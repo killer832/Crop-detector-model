@@ -1,0 +1,8 @@
+# Runtime dependencies for the CLI model and FastAPI service
+fastapi==0.121.3
+uvicorn[standard]==0.38.0
+python-multipart==0.0.20
+transformers==4.52.4
+torch==2.13.0
+torchvision==0.28.0
+pillow==12.3.0
